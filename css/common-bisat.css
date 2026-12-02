@@ -10,7 +10,7 @@
     padding: 30px;
     margin-bottom: 80px;
     font-size: 38px;
-}    
+}
 
 .body_front_error>p {
     color: white;
@@ -21,4 +21,20 @@ a.error.link {
     text-decoration: none;
     background-color: #b0690e;
     padding: 2px 8px;
+}
+
+.modal-dialog.popup-company.banner1 {
+    background-image: url(../pic/home-welcome-banner-1.jpg);
+}
+
+.modal-dialog.popup-company.banner2 {
+    background-image: url(../pic/home-welcome-banner-2.jpg);
+}
+
+.modal-dialog.popup-company.banner3 {
+    background-image: url(../pic/home-welcome-banner-3.jpg);
+}
+
+.modal-dialog.popup-company.banner4 {
+    background-image: url(../pic/home-welcome-banner-4.jpg);
 }
