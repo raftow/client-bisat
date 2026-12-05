@@ -388,10 +388,11 @@ div.hzm_data_afile_id>div>a.downloadbtn.fright {
 
 .hzm_help {
     padding: 5px;
-    background-color: #c1e5c266;
-    color: #047e7a;
+    background-color: transparent;
+    color: #0874a2;
     font-size: 16px;
     font-family: title;
+    text-align: center;
 }
 
 .downloadbtn {
